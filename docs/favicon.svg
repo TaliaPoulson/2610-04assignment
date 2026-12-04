@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="210" viewBox="12.5 0 210 210" role="img" aria-labelledby="title">
+  <title id="title">Salt Lake City mountain and lake logo</title>
+  <circle cx="117.5" cy="104.5" r="94" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="2.5"/>
+  <path d="M50.5 107.5 92.5 48.5Q94.5 45.5 97 48.5L121 80 142 57.5Q144.5 54 147 57.5L184 107.5Q186 111.5 181.5 111.5H53Q48.5 111.5 50.5 107.5Z" fill="#243F52" stroke="#457A85" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="m81.5 64 11-15.5q2-3 4.5 0L121 80l-16-6.5-10.5 9Z" fill="#FFFFFF" stroke="#457A85" stroke-width="2.1" stroke-linejoin="round"/>
+  <path d="M53.5 132h129M71.5 151.5h91" fill="none" stroke="#457A85" stroke-width="10.5" stroke-linecap="round"/>
+</svg>
