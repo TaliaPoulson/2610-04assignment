@@ -109,3 +109,70 @@ footer {
     font-weight: 300;
   }
 }
+.concept-copy {
+  margin: 1rem $gutter 1.25rem;
+
+  h2, h3 {
+    color: $color-primary;
+    margin-block: .75rem .25rem;
+  }
+
+  p {
+    margin-block: 0 .75rem;
+    line-height: 1.55;
+  }
+}
+
+.destinations {
+  list-style: "✓  ";
+  margin-block: .25rem 0;
+  padding-left: 1.5rem;
+
+  li::marker {
+    color: $color-secondary;
+    font-weight: $font-weight-heavy;
+  }
+}
+
+.site-nav a[aria-current] {
+  color: $color-primary;
+  font-weight: $font-weight-heavy;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+
+  &:hover {
+    color: white;
+  }
+}
+
+.hero span {
+  background-color: $color-trans-w90;
+  color: $color-primary;
+}
+
+footer {
+  h2 {
+    margin: 0 0 .35rem;
+    font-size: 1.2rem;
+  }
+
+  address {
+    margin-bottom: .85rem;
+    font-style: normal;
+    line-height: 1.5;
+  }
+
+  a {
+    color: inherit;
+    text-underline-offset: .18em;
+  }
+
+  .social a {
+    color: $color-primary;
+  }
+
+  a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
+  }
+}

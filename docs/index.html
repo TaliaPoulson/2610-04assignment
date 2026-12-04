@@ -4,24 +4,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>City Page | Salt Lake City</title>
+  <title>Concept Page | Salt Lake City</title>
 
   <!-- STYLESHEETS -->
-<link rel="stylesheet" href="sass/styles.min.css">
+  <link rel="stylesheet" href="sass/styles.min.css">
   <!-- GOOGLE FONT -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;500;700&amp;display=swap"
     rel="stylesheet">
 
   <!-- OPEN GRAPH DATA -->
-  <meta property="og:title" content="City Page | Salt Lake City">
+  <meta property="og:title" content="Concept Page | Salt Lake City">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://taliapoulson.github.io/2610-04assignment/photos/opengraph.jpg">
-  <meta property="og:logo" content="https://taliapoulson.github.io/2610-04assignment/images/logo.svg" />
-  <meta property="og:url" content="https://taliapoulson.github.io/2610-04assignment">
-  <meta property="og:description" content="Salt Lake City city page for DWDD 2610 Unit 04.">
+  <meta property="og:image:alt" content="Salt Lake City landscape">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://taliapoulson.github.io/2610-04assignment/">
+  <meta property="og:description" content="Explore Salt Lake City, from downtown parks to trails in the Wasatch foothills.">
   <meta property="og:site_name" content="Salt Lake City">
 
   <!-- FAV ICON LINKS -->
@@ -38,37 +40,51 @@
 
 </head>
 
-<body>
+<body id="top">
   <header>
-    <img src="images/logo.svg" alt="Paul Cheney Site Logo" width="24" height="24" loading="lazy">
+    <img src="images/logo.svg" alt="Salt Lake City logo" width="238" height="210">
     <span>Talia Poulson</span>
-    <button class="hamburger-button" aria-label="navigation links"></button>
+    <button type="button" class="hamburger-button" aria-label="Toggle navigation" aria-controls="site-navigation" aria-expanded="false"></button>
   </header>
-  <nav>
-    <ul class="site-nav">
-      <li><a href="#">Home Page</a></li>
-      <li class="active"><a href="#">City Page</a></li>
-      <li><a href="#">Other Page</a></li>
+  <nav aria-label="Main navigation">
+    <ul class="site-nav" id="site-navigation">
+      <li><a href="#top">Home Page</a></li>
+      <li class="active"><a href="#concept" aria-current="location">Concept Page</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
-  <main>
-    <h1>City Page</h1>
-<div class="hero">
-  <img src = "photos/hero-landscape.webp" alt = "Landscape" width= "1200" height="412">
-  <span>Salt Lake City Landscape</span>
-</div>
-
-<h2>Vacation Spots</h2>
-
-
-  </main>
-  <footer>
-    <section class="social">
-      <a href="#" target="_blank"><img src="images/icon-github.svg" alt="GitHub Icon" width="16" height="16"></a>
-      <a href="#" target="_blank"><img src="images/icon-linkedin.svg" alt="Linked In Icon" width="16" height="16"></a>
-      <a href="#" target="_blank"><img src="images/icon-youtube.svg" alt="Youtube Icon" width="16" height="16"></a>
-      <a href="#" target="_blank"><img src="images/icon-facebook.svg" alt="Facebook Icon" width="16" height="16"></a>
+  <main id="concept">
+    <h1>Concept Page</h1>
+    <div class="hero">
+      <img src="photos/hero-landscape.webp" alt="Salt Lake City landscape" width="1440" height="810">
+      <span>Salt Lake City Landscape</span>
+    </div>
+    <section class="concept-copy" aria-labelledby="vacation-spots">
+      <h2 id="vacation-spots">Vacation Spots</h2>
+      <p>Start downtown, spend an afternoon in a city park, or head to the Wasatch foothills for a view across the valley.</p>
+      <h3>Places to visit</h3>
+      <ul class="destinations">
+        <li>Downtown Salt Lake City</li>
+        <li>Liberty Park and Tracy Aviary</li>
+        <li>Bonneville Shoreline Trail</li>
+      </ul>
     </section>
+  </main>
+  <footer id="contact">
+    <h2>City Contact</h2>
+    <address>
+      Salt Lake City Offices<br>
+      240 Example Avenue, Suite 100<br>
+      Salt Lake City, UT 84111<br>
+      <a href="mailto:info@slc.gov">info@slc.gov</a><br>
+      <a href="tel:+18015550104">801&#8209;555&#8209;0104</a>
+    </address>
+    <div class="social" role="group" aria-label="Social media">
+      <a href="#"><img src="images/icon-github.svg" alt="GitHub Icon" width="16" height="16"></a>
+      <a href="#"><img src="images/icon-linkedin.svg" alt="Linked In Icon" width="16" height="16"></a>
+      <a href="#"><img src="images/icon-youtube.svg" alt="Youtube Icon" width="16" height="16"></a>
+      <a href="#"><img src="images/icon-facebook.svg" alt="Facebook Icon" width="16" height="16"></a>
+    </div>
     <p>&copy; <span id="currentyear"></span> &bull; Talia Poulson &bull; DWDD2610</p>
   </footer>
 </body>
