@@ -1,16 +1,27 @@
+/************************** IMPORT VARIABLES **************************/
 @use "variables" as *;
 
-@media (min-width: $break-point) {
-  .header-inner { grid-template-columns: 1fr auto; }
-  .menu-button { display: none; }
-  nav {
-    display: block;
-    grid-column: auto;
+// MEDIA QUERY STARTS HERE
+@media only screen and (min-width: $break-point) {
 
-    ul { display: flex; gap: .4rem; margin: 0; }
-  }
-  .hero { grid-template-columns: 4fr 5fr; padding-block: 4rem; gap: 2.5rem; }
-  .hero img { aspect-ratio: 3 / 2; }
-  .places { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .footer-inner { grid-template-columns: 1fr auto; align-items: end; }
+    header,
+    main,
+    nav,
+    footer {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+
+
+/************************** HERO LAYOUT **************************/
+.hero {
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 0 $gutter;
+    @include img-shadow-1;
 }
+
+
+
+} // end media query

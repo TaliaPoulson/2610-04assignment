@@ -1,105 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Explore | Salt Lake City</title>
-  <meta name="description" content="Explore Salt Lake City, from downtown parks and trails to the foothills of the Wasatch Mountains.">
-  <meta property="og:title" content="Explore | Salt Lake City">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://taliapoulson.github.io/slc-concept-page/">
-  <link rel="canonical" href="https://taliapoulson.github.io/slc-concept-page/">
-  <meta property="og:site_name" content="Salt Lake City">
-  <meta property="og:description" content="Find places to visit in Salt Lake City and plan a day downtown or in the foothills.">
-  <meta property="og:image" content="https://taliapoulson.github.io/slc-concept-page/photos/social-preview.jpg">
-  <meta property="og:image:alt" content="Salt Lake City landscape with the city name below">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="favicon-96x96.png" sizes="96x96" type="image/png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Page | Salt Lake City</title>
+
+  <!-- STYLESHEETS -->
+<link rel="stylesheet" href="sass/styles.min.css">
+  <!-- GOOGLE FONT -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;500;700&display=swap" rel="stylesheet">
-  <link href="styles/styles.css" rel="stylesheet">
-  <script src="scripts/navigation.js" defer></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+    rel="stylesheet">
+
+  <!-- OPEN GRAPH DATA -->
+  <meta property="og:title" content="City Page | Salt Lake City">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://taliapoulson.github.io/2610-04assignment/photos/opengraph.jpg">
+  <meta property="og:logo" content="https://taliapoulson.github.io/2610-04assignment/images/logo.svg" />
+  <meta property="og:url" content="https://taliapoulson.github.io/2610-04assignment">
+  <meta property="og:description" content="Salt Lake City city page for DWDD 2610 Unit 04.">
+  <meta property="og:site_name" content="Salt Lake City">
+
+  <!-- FAV ICON LINKS -->
+  <link rel="icon" type="image/png" href="favicon-96x96.png?v=slc-1" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=slc-1" />
+  <link rel="shortcut icon" href="favicon.ico?v=slc-1" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Salt Lake City" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- SCRIPTS -->
   <script src="scripts/year.js" defer></script>
+  <script src="scripts/navigation.js" defer></script>
+
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#main">
-        <img src="images/logo.svg" width="46" height="46" alt="">
-        <span>Salt Lake City</span>
-      </a>
-      <button class="menu-button" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="site-navigation" aria-label="Main navigation">
-        <ul>
-          <li><a href="#main" aria-current="location">Explore</a></li>
-          <li><a href="#visit">Places to visit</a></li>
-          <li><a href="#contact">City contact</a></li>
-        </ul>
-      </nav>
-    </div>
+  <header>
+    <img src="images/logo.svg" alt="Paul Cheney Site Logo" width="24" height="24" loading="lazy">
+    <span>Talia Poulson</span>
+    <button class="hamburger-button" aria-label="navigation links"></button>
   </header>
-  <main id="main" class="container">
-    <section class="hero" aria-labelledby="page-title">
-      <div>
-        <h1 id="page-title">Explore Salt Lake City</h1>
-        <p>Spend a day downtown or head into the Wasatch foothills. Start with a few places you can fit into one visit.</p>
-        <a class="button" href="#visit">Find places to visit</a>
-      </div>
-      <img src="photos/salt-lake-city.webp" alt="Salt Lake City landscape beneath the Wasatch Mountains">
-    </section>
-    <section id="visit" class="visit" aria-labelledby="visit-title">
-      <h2 id="visit-title">Places to visit</h2>
-      <div class="places">
-        <article>
-          <h3>Downtown</h3>
-          <p>Start at Library Square, then walk to the shops and public spaces around Main Street.</p>
-        </article>
-        <article>
-          <h3>Liberty Park</h3>
-          <p>Take a walk around the park, bring a picnic, or make time for Tracy Aviary.</p>
-        </article>
-        <article>
-          <h3>Wasatch foothills</h3>
-          <p>Explore the Bonneville Shoreline Trail for views across the valley.</p>
-        </article>
-      </div>
-      <div class="planning">
-        <h3>Before you go</h3>
-        <ul>
-          <li>Check trail conditions and the weather.</li>
-          <li>Bring water and sun protection.</li>
-          <li>Plan your parking or transit route ahead of time.</li>
-        </ul>
-      </div>
-    </section>
+  <nav>
+    <ul class="site-nav">
+      <li><a href="#">Home Page</a></li>
+      <li class="active"><a href="#">City Page</a></li>
+      <li><a href="#">Other Page</a></li>
+    </ul>
+  </nav>
+  <main>
+    <h1>City Page</h1>
+<div class="hero">
+  <img src = "photos/hero-landscape.webp" alt = "Landscape" width= "1200" height="412">
+  <span>Salt Lake City Landscape</span>
+</div>
+
+<h2>Vacation Spots</h2>
+
+
   </main>
-  <footer id="contact" class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <h2>City contact</h2>
-        <address>
-          240 Example Avenue, Suite 100<br>
-          Salt Lake City, UT 84111<br>
-          <a href="mailto:info@slc.gov">info@slc.gov</a><br>
-          <a href="tel:+18015550104">801&#8209;555&#8209;0104</a>
-        </address>
-      </div>
-      <div>
-        <ul class="social" aria-label="Social media placeholders">
-          <li><a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="" width="22" height="22"></a></li>
-          <li><a href="#" aria-label="YouTube"><img src="images/icon-youtube.svg" alt="" width="22" height="22"></a></li>
-          <li><a href="#" aria-label="LinkedIn"><img src="images/icon-linkedin.svg" alt="" width="22" height="22"></a></li>
-        </ul>
-        <p>&copy; <span id="currentyear"></span> Salt Lake City concept page</p>
-      </div>
-    </div>
+  <footer>
+    <section class="social">
+      <a href="#" target="_blank"><img src="images/icon-github.svg" alt="GitHub Icon" width="16" height="16"></a>
+      <a href="#" target="_blank"><img src="images/icon-linkedin.svg" alt="Linked In Icon" width="16" height="16"></a>
+      <a href="#" target="_blank"><img src="images/icon-youtube.svg" alt="Youtube Icon" width="16" height="16"></a>
+      <a href="#" target="_blank"><img src="images/icon-facebook.svg" alt="Facebook Icon" width="16" height="16"></a>
+    </section>
+    <p>&copy; <span id="currentyear"></span> &bull; Talia Poulson &bull; DWDD2610</p>
   </footer>
 </body>
+
 </html>
